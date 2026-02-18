@@ -10,7 +10,7 @@ A **Nextflow DSL2** pipeline that processes gVCF files per cohort, filters for Q
 
 ```bash
 # Clone the repository
-git clone https://github.com/<YOUR_USERNAME>/bioinformatics-technical-test.git
+git clone https://github.com/EtienneNtumba/Bioinformatician_technical_test.git
 cd bioinformatics-technical-test
 
 # Run the pipeline
