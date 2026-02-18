@@ -1,0 +1,6 @@
+[INFO] Parquet saved: Cohort_A_het_counts.parquet
+SampleID  Age Ancestry  IQ   Cohort  Het_Count
+6iegzyVR   25      EUR  95 Cohort_A       1017
+flwxQ4S6   68      AFR 121 Cohort_A       4075
+l1m7WayG   54      EUR 114 Cohort_A       1446
+[INFO] PDF report saved: Cohort_A_report.pdf

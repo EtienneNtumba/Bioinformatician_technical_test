@@ -1,0 +1,6 @@
+[INFO] Parquet saved: Cohort_B_het_counts.parquet
+SampleID  Age Ancestry  IQ   Cohort  Het_Count
+y9NrF4aH   67      AMR 105 Cohort_B       2658
+TXBZa1Rf   82      AMR 101 Cohort_B       1629
+p0vXFG9j   39      EUR  91 Cohort_B       4397
+[INFO] PDF report saved: Cohort_B_report.pdf
